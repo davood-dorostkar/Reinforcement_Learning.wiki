@@ -1,3 +1,6 @@
+## Important!
+before start, check `pytorch` & `cuda` & `nvidia driver` version compatibility (explained below)
+
 ## Use pytorch docker:
 Install which version you need in [Link](https://hub.docker.com/r/pytorch/pytorch/tags). recommended: `1.7.1-cuda11.0-cudnn8-devel` <br>
 `python`, `cuda`, `cudnn`, `pytorch`, `numpy`, `conda` are pre-installed
@@ -9,16 +12,23 @@ not needed if using above docker
 ## install PyTorch:
 not needed if using above docker
 [Link](https://github.com/davood-dorostkar/Docker/wiki/02_pytorch_docker)
-## Install Nvidia dirver
+## Install Nvidia driver
 > only on your system, not in docker
+
 check which drivers can be installed on your system
 ```
 sudo apt install nvidia-diver- [double tab]
 ```
 you should select whichever driver that is compatible with your cuda version (used in docker image or will be installed manually)
 
+[Link](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html#cuda-major-component-versions__table-cuda-toolkit-driver-versions)
+
+
+![](https://github.com/davood-dorostkar/Reinforcement_Learning/blob/main/cuda-compatibility-table.png)
+![](https://github.com/davood-dorostkar/Reinforcement_Learning/blob/main/cuda-compatiblity-architecture.png)
 ## Install CUDA:
-> if using Nvidia/Cuda docker, you do not need this inside docker, but you have to install cuda in the host computer
+if using Nvidia/Cuda docker, you do not need this inside docker, but you have to install cuda in the host computer <br>
+For CUDA 11.0
 ```
 wget http://developer.download.nvidia.com/compute/cuda/11.0.2/local_installers/cuda_11.0.2_450.51.05_linux.run
 sudo sh cuda_11.0.2_450.51.05_linux.run
