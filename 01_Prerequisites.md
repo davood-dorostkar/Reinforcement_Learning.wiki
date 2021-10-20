@@ -42,18 +42,3 @@ restart docker:
 ```
 sudo systemctl restart docker
 ```
-
-
-## Use pytorch docker:
-Install which version you need in [Link](https://hub.docker.com/r/pytorch/pytorch/tags). recommended: `1.7.1-cuda11.0-cudnn8-devel` <br>
-`python`, `cuda`, `cudnn`, `pytorch`, `numpy`, `conda` are pre-installed
-
-## Install Python:
-> not needed if using above docker
-
-[Link](https://github.com/davood-dorostkar/Docker/wiki/02_pytorch_docker)
-
-## install PyTorch:
-> not needed if using above docker
-
-[Link](https://github.com/davood-dorostkar/Docker/wiki/02_pytorch_docker)
