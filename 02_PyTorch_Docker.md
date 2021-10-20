@@ -1,7 +1,7 @@
 # 1. Use PyTorch docker (Most Recommended)
-get compatible docker image with your system's CUDA/GPU Driver installation:
-
-[Link](https://hub.docker.com/r/pytorch/pytorch/tags)
+Get compatible docker image with your system's CUDA/GPU Driver installation:<br> 
+Install which version you need in [Link](https://hub.docker.com/r/pytorch/pytorch/tags).<br> recommended: `1.7.1-cuda11.0-cudnn8-devel` <br>
+`python`, `cuda`, `cudnn`, `pytorch`, `numpy`, `conda` are pre-installed
 
 # 2. Manual
 get cuda docker:
