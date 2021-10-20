@@ -15,6 +15,7 @@ wget http://developer.download.nvidia.com/compute/cuda/11.0.2/local_installers/c
 sudo sh cuda_11.0.2_450.51.05_linux.run
 ```
 ## Install Cuda-Container-Toolkit
+this is required for container-gpu communication
 ```
 distribution=$(. /etc/os-release;echo $ID$VERSION_ID) \
    && curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add - \
