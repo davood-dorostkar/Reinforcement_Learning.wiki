@@ -1,7 +1,9 @@
 # 1. Use PyTorch docker (Most Recommended)
 Get compatible docker image with your system's CUDA/GPU Driver installation from: [Pytorch dockers](https://hub.docker.com/r/pytorch/pytorch/tags).
 
-recommended: `1.7.1-cuda11.0-cudnn8-devel`
+recommended for old GPUs: [setup old gpu](https://github.com/davood-dorostkar/Reinforcement_Learning/wiki/03_Setup-for-old-GPUs)
+
+recommended for new GPUs: `1.7.1-cuda11.0-cudnn8-devel`
 
 `python`, `cuda`, `cudnn`, `pytorch`, `numpy`, `conda` are pre-installed
 
