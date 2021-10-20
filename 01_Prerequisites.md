@@ -25,6 +25,7 @@ you should select whichever driver that is compatible with your cuda version (us
 
 [Link](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html#cuda-major-component-versions__table-cuda-toolkit-driver-versions)
 
+[Link](https://docs.nvidia.com/deploy/cuda-compatibility/)
 
 ![](https://github.com/davood-dorostkar/Reinforcement_Learning/blob/main/cuda-compatibility-table.png)
 ![](https://github.com/davood-dorostkar/Reinforcement_Learning/blob/main/cuda-compatiblity-architecture.png)
