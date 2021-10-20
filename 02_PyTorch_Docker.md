@@ -1,14 +1,16 @@
 # 1. Use PyTorch docker (Most Recommended)
-Get compatible docker image with your system's CUDA/GPU Driver installation:<br> 
-Install which version you need in [Link](https://hub.docker.com/r/pytorch/pytorch/tags).<br> recommended: `1.7.1-cuda11.0-cudnn8-devel` <br>
+Get compatible docker image with your system's CUDA/GPU Driver installation from: [Pytorch dockers](https://hub.docker.com/r/pytorch/pytorch/tags).
+
+recommended: `1.7.1-cuda11.0-cudnn8-devel`
+
 `python`, `cuda`, `cudnn`, `pytorch`, `numpy`, `conda` are pre-installed
 
 # 2. Manual
-get cuda docker:
+Get cuda docker (for example):
 ```
 docker pull nvidia/cuda:11.1.1-base-ubuntu20.04
 ```
-run it:
+Run it:
 ```
 docker run -it --rm --name pytorch nvidia/cuda
 ```
@@ -32,7 +34,9 @@ commit the docker image:
 docker commit pytorch pytorch:cuda11.1_python3.8.10
 ```
 ## Install PyTorch
-download and install:
+Check your compatible version here: [Pytorch versions](https://pytorch.org/get-started/previous-versions/)
+
+download and install (example: pytorch 1.8.0):
 ```
 pip install torch==1.8.0+cu111 torchvision==0.9.0+cu111 torchaudio==0.8.0 -f https://download.pytorch.org/whl/torch_stable.html
 ```
