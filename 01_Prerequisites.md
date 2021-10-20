@@ -1,12 +1,32 @@
-## Install python:
+## Use pytorch docker:
+Install which version you need in [Link](https://hub.docker.com/r/pytorch/pytorch/tags). recommended: `1.7.1-cuda11.0-cudnn8-devel` <br>
+`python`, `cuda`, `cudnn`, `pytorch`, `numpy`, `conda` are pre-installed
+
+## Install Python:
 [Link](https://github.com/davood-dorostkar/Docker/wiki/02_pytorch_docker)
 
 ## install PyTorch:
 [Link](https://github.com/davood-dorostkar/Docker/wiki/02_pytorch_docker)
 
 ## Install CUDA:
-> if using Nvidia/Cuda docker, you do not need this
+> if using Nvidia/Cuda docker, you do not need this inside docker, but you have to install cuda in the host computer
 ```
 wget https://developer.download.nvidia.com/compute/cuda/11.1.0/local_installers/cuda_11.1.0_455.23.05_linux.run
 sudo sh cuda_11.1.0_455.23.05_linux.run
+```
+## Install Cuda-Container-Toolkit
+```
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID) \
+   && curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add - \
+   && curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+```
+```
+sudo apt-get update
+```
+```
+sudo apt-get install -y nvidia-docker2
+```
+restart docker:
+```
+sudo systemctl restart docker
 ```
