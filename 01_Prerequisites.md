@@ -3,10 +3,19 @@ Install which version you need in [Link](https://hub.docker.com/r/pytorch/pytorc
 `python`, `cuda`, `cudnn`, `pytorch`, `numpy`, `conda` are pre-installed
 
 ## Install Python:
+not needed if using above docker
 [Link](https://github.com/davood-dorostkar/Docker/wiki/02_pytorch_docker)
 
 ## install PyTorch:
+not needed if using above docker
 [Link](https://github.com/davood-dorostkar/Docker/wiki/02_pytorch_docker)
+## Install Nvidia dirver
+> only on your system, not in docker
+check which drivers can be installed on your system
+```
+sudo apt install nvidia-diver- [double tab]
+```
+you should select whichever driver that is compatible with your cuda version (used in docker image or will be installed manually)
 
 ## Install CUDA:
 > if using Nvidia/Cuda docker, you do not need this inside docker, but you have to install cuda in the host computer
