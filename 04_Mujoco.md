@@ -24,5 +24,5 @@ xhost +
 ```
 run docker file:
 ```
-docker run -it --name mujoco -e DISPLAY=$DISPLAY  -v /tmp/.X11-unix:/tmp/.X11-unix:rw [Image ID]
+docker run -it --name mujoco -e DISPLAY=$DISPLAY --gpus all --rm -v /tmp/.X11-unix:/tmp/.X11-unix:rw [Image ID]
 ```
