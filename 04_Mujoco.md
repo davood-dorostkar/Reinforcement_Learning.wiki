@@ -9,6 +9,7 @@ apt install -y python3-pip &&\
 apt install wget &&\
 wget https://mujoco.org/download/mujoco210-linux-x86_64.tar.gz &&\
 tar -xzf mujoco210-linux-x86_64.tar.gz &&\
+mkdir .mujoco &&\
 mv mujoco210 .mujoco/mujoco210 &&\
 rm mujoco210-linux-x86_64.tar.gz &&\
 pip install dm_control &&\
