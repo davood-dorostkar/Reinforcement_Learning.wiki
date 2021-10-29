@@ -1,4 +1,7 @@
 ## Installation
+Using ubuntu bare docker file:
+
+_Inside docker_
 ```
 apt update &&\
 apt -y upgrade &&\
@@ -12,4 +15,14 @@ pip install dm_control &&\
 export MJLIB_PATH=~/.mujoco/mujoco210/bin/libmujoco210.so &&\
 apt -y install libglfw3 libglew2.1 libxrandr2 libxinerama1 libexpat1 libxcursor1 &&\
 
+```
+allow access to display:
+
+_Inside host pc_
+```
+xhost +
+```
+run docker file:
+```
+docker run -it --name mujoco -e DISPLAY=$DISPLAY  -v /tmp/.X11-unix:/tmp/.X11-unix:rw [Image ID]
 ```
