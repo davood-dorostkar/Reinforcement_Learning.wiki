@@ -9,3 +9,10 @@
 
 [Understanding Proximal Policy Optimization](https://towardsdatascience.com/understanding-and-implementing-proximal-policy-optimization-schulman-et-al-2017-9523078521ce)
 
+[Reinforcement Learning: Proximal Policy Optimization (PPO)](https://blogs.oracle.com/ai-and-datascience/post/reinforcement-learning-proximal-policy-optimization-ppo)
+
+[A Brief Introduction to Proximal Policy Optimization](https://www.geeksforgeeks.org/a-brief-introduction-to-proximal-policy-optimization/)
+
+[video](https://www.youtube.com/watch?v=5P7I-xPq8u8)
+
+[video](https://www.youtube.com/watch?v=lYP3cF2wqOY)
